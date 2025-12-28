@@ -1,0 +1,86 @@
+- Rust Kya Hai?
+
+Rust ek 'system programming language' hai. Iska matlab hai ki ye language aise programs banane ke liye design ki gayi hai jo computer ke andar ke kaam ke kareeb ho. Matlab ye aise software banata hai jo hardware aur machine ke saath directly kaam kar sake.
+
+Rust ko mostly aise programs me use kiya jaata hai jo fast, stable aur reliable hone chahiye. Jaise: operating system ke tools, file handling programs, aur heavy software jo performance critical ho.
+
+- Rust aur System Level Kaam
+
+System programming ka simple matlab hai ki hum computer ke andar ke resources (jaise memory, CPU, storage) ko control karte hain.
+
+Rust ye cheeze easy bana deta hai:
+
+* Memory ko efficiently use karna
+* Programs ko fast aur stable banaye rakhna
+* Errors aur crashes ko reduce karna
+* Multi-tasking safe aur easy banane me help karna
+
+Iska fayda ye hai ki Rust me likhe programs reliable aur heavy kaam ke liye ready hote hain.
+
+- Hard Drive ya Files ke Saath Kaam
+
+Rust me file system ke saath kaam karna kaafi simple hai. Matlab hum easily:
+
+* Nayi files bana sakte hain
+* Files me data read ya write kar sakte hain
+* Folders create ya delete kar sakte hain
+* Data ko disk par safe tarike se save kar sakte hain
+
+Rust ensure karta hai ki ye sab kaam safe ho aur file corruption ya system crash ka risk kam ho.
+
+- Memory Management
+
+Memory ek important resource hai computer me. Agar memory ka galat use ho jaaye, to program crash ya slow ho sakta hai.
+
+Rust ka special feature hai 'automatic memory management without garbage collector'. Matlab:
+
+* Har data ka ek “owner” hota hai
+* Jab data ka use khatam ho jaata hai, memory automatically free ho jaati hai
+* Extra memory waste nahi hoti
+* Memory ke common errors (like double use) Rust prevent karta hai
+
+Isse programs smooth aur crash-free chalti hain.
+
+- Concurrency (Ek Saath Kaam Karna)
+
+Kabhi kabhi hume program me ek hi waqt me multiple kaam karne hote hain. Ye multi-tasking ya concurrency kehlata hai.
+
+Rust is cheez ko safe banata hai:
+
+* Multiple tasks ek saath chal sakte hain
+* Threads ke beech data safe rehta hai
+* Galat memory access aur data race compile time par hi pakad liye jaate hain
+
+Isse programs zyada stable aur reliable hote hain, aur hang hone ka chance kam ho jaata hai.
+
+- Rust ki Speed
+
+Rust ka performance kaafi fast hai.
+
+Reasons:
+
+* Extra background process ya garbage collection nahi hota
+* Direct machine instructions generate hote hain
+* Memory aur CPU ka efficient use hota hai
+
+Isliye Rust programs C aur C++ ke speed ke barabar fast chal sakte hain. Ye heavy software aur performance-critical tools ke liye best hai.
+
+- Rust ke Key Benefits
+
+Rust hume ye cheeze provide karta hai:
+
+1. 'Memory Safe Programs' – Memory leak aur crash se bachata hai
+2. 'Safe Multi-tasking' – Multiple kaam ek saath karne me help karta hai
+3. 'Fast Performance' – System resources efficiently use karta hai
+4. 'Easy File Handling' – Hard drive aur files ke saath kaam simple aur safe
+
+- Summary
+
+Rust ek modern system programming language hai jo:
+
+* Computer ke resources ko efficiently use karta hai
+* Programs ko fast, reliable aur crash-free banata hai
+* Multi-tasking safe banata hai
+* File aur storage handling easy banata hai
+
+Ye language un logon ke liye perfect hai jo performance aur safety dono chahte hain.
